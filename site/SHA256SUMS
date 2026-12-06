@@ -2,7 +2,7 @@ d6f3dec00f7d8016906e2f7c44dc4df55cc78833bbccca271ded7411f99a16ed  ./free-frequen
 00f0e22d9cc3190e84f4ff9c3c5194b0439cd664526238424a40805277dd2129  ./frequency-approved.svg
 dd486dfe9051bde29770315689b5f9ef79a74ce806f2737c665ecee0de350123  ./frequency-hardware-approved.png
 001036f6f42c0c87919af6365e4de37e1744e5b4f20e53afafe0585a3c397cc7  ./frequency-material.webp
-a6c53b4109ff5bfad82992b0730e94a3d5db0abd8e885a2e282ed737b7a3bf4b  ./index.html
+37b7aeaaa83a2c84d464f81e01b57b87dfde8369b1e11c1e244d76200b327245  ./index.html
 8ccff397a968b64a9292a686604f606a6063dbb0e22cbbfaa87d3179ecab97c0  ./listing-agent-beta-showcase.webp
 de70d0fb4a937dcfdf6b332cfc809d37ee6460e10422dca822783cd772a797cf  ./oracle-spectral-green.jpg
 50754b72b2a85720a6aac71f319ac02223e6591247d88830352daf42ed44c8b2  ./oracle-spectral-red.jpg
@@ -15,6 +15,6 @@ de70d0fb4a937dcfdf6b332cfc809d37ee6460e10422dca822783cd772a797cf  ./showroom-ass
 15b7b3d38ada1f907692864c4a8860ff71d3faab1f369c13ef723d4454742429  ./sitemap.xml
 b3acf6e033054a0deccee3a4462d4989b3ebb377b6991fcb733d013d2153d505  ./workshop-original.webp
 93cce4c00cd2b9fc00c3675273139c4f1badaedbfa283a1fe40160e82726c644  ./workshop-wall.webp
-95bee417283114b710d8c75e84ce844ecd7ff3710e9fc71c8188452765e4b583  ./search/index.html
-290743b1a508197803d6de33ef2dedbb6e023243caa11d6a64962a200ebd309a  ./search/search.css
+fcf799eb0ab1fbdff54cb21a6578d1a34109d18acd819b48d264a4d5046e87f8  ./search/index.html
+6bda698c0ca3cb661407ab04d20d2b4869c51ab592e85f79115f31919d9ada47  ./search/search.css
 9fded53e39cc7f40e623b80c067cd88656a62a32295ec0d5377661e9413b1fbb  ./search/search.js

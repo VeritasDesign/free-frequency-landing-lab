@@ -9,15 +9,17 @@
 <script type="module" src="./search.js"></script>
 </head>
 <body>
-<header><a href="https://www.frequencyengine.com/" aria-label="Frequency home"><img src="../frequency-approved.svg" width="132" height="30" alt="Frequency"></a><span>Search</span></header>
+<header><a href="https://www.frequencyengine.com/" aria-label="Frequency home"><img src="../frequency-approved.svg" width="132" height="30" alt="Frequency"></a><span>Search</span><small class="header-note">PUBLIC SOURCES · NO ADS</small></header>
 <main>
 <section class="intro">
+<div class="signal" aria-hidden="true"></div>
 <p class="eyebrow">FREQUENCY SEARCH</p>
 <h1>Find what you want.</h1>
 <p>Search public records, books, reference articles, and research. No ads or paid rankings.</p>
 <form id="search" role="search">
 <label for="q" class="sr">Search terms</label>
-<input id="q" name="q" type="search" maxlength="160" placeholder="Search by topic or place" autocomplete="off" required>
+<svg class="search-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+<input id="q" name="q" type="search" maxlength="160" placeholder="Topic or place" autocomplete="off" required>
 <button type="submit">Search</button>
 </form>
 <div class="search-scope" role="group" aria-label="Search scope"><button id="standard-mode" type="button" aria-pressed="true">General</button><button id="archive-mode" type="button" aria-pressed="false">Archives</button></div>

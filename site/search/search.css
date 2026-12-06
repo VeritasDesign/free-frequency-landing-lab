@@ -1,3 +1,40 @@
 :root{color-scheme:dark;--ink:#f6f1e8;--sub:#b9b4a9;--line:#37352f;--bg:#131310;--gold:#e7c780;--focus:#e9d6a6;font:17px/1.55 system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}header,main,footer{width:min(780px,calc(100% - 36px));margin-inline:auto}header{min-height:68px;display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--line)}header a{display:flex;align-items:center;min-height:44px}header img{display:block;max-width:100%;object-fit:contain}header span{letter-spacing:.04em;border-left:1px solid #5c584c;color:var(--sub);padding-left:14px;font-size:.9rem}main{min-height:60vh}.intro{padding:clamp(40px,12vh,112px) 0 20px}.eyebrow{letter-spacing:.18em;font-size:.68rem;font-weight:700;color:var(--gold);margin:0 0 .45em}h1{font-size:clamp(2.3rem,8vw,4.5rem);font-weight:660;line-height:1.02;letter-spacing:-.055em;margin:0 0 .25em}.intro>p:not(.eyebrow){color:var(--sub);margin:0 0 23px}form{display:flex;gap:8px;max-width:100%}form input,button,select{font:inherit;border:1px solid var(--line);border-radius:10px;min-height:44px}form input{min-width:0;width:100%;background:#1e1e1a;color:var(--ink);padding:11px 14px}form button{background:var(--gold);color:#1d160b;font-weight:700;padding:0 15px;cursor:pointer}.examples{display:flex;align-items:center;gap:5px 6px;flex-wrap:wrap;color:var(--sub);font-size:.8rem;margin-top:10px}.examples button,select{background:none;color:var(--sub);cursor:pointer;padding:0 9px}.toolbar{display:flex;justify-content:space-between;align-items:start;gap:12px;border-top:1px solid var(--line);padding-top:12px}.toolbar label{display:flex;align-items:center;gap:7px;white-space:nowrap;font-size:.82rem;color:var(--sub)}#status{font-size:.9rem;color:var(--sub);padding-top:8px}#results{padding:0;margin:0;list-style:none}#results li{border-bottom:1px solid var(--line);padding:15px 0}#results a{display:inline-block;padding-block:4px;font-size:1.13rem;line-height:1.35;overflow-wrap:anywhere}#results p{color:var(--sub);margin:5px 0;overflow-wrap:anywhere}.source{color:var(--sub);font-size:.8rem}a{color:var(--gold);text-underline-offset:.2em}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--focus);outline-offset:3px}details{font-size:.85rem;color:var(--sub);margin-top:14px}summary{cursor:pointer;padding-block:7px}small{font-size:.76rem;color:var(--sub)}footer{margin-block:24px;padding-block:10px;border-top:1px solid var(--line)}.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}body.has-query .intro{padding-top:28px}@media(max-width:440px){.toolbar{flex-wrap:wrap}.intro{padding-top:46px}}[hidden]{display:none!important}
 
 .search-scope{display:flex;gap:7px;margin-top:12px}.search-scope button{padding-inline:13px;background:transparent;color:var(--sub);cursor:pointer;font-size:.86rem}.search-scope button[aria-pressed=true]{background:#2a251a;border-color:#ad9561;color:var(--ink)}#archive-intro{font-size:.9rem;color:var(--sub);margin:8px 0 0}
+
+/* Frequency workshop palette; the ornament stays out of the way once results arrive. */
+:root{--ink:#f3f6ef;--sub:#b5c5bc;--line:#344139;--bg:#101713;--gold:#edcb85;--focus:#ffe1a1}
+body{background:radial-gradient(ellipse 80% 34rem at 72% 0%,#20312a 0%,transparent 95%),var(--bg)}
+header, main, footer{width:min(920px,calc(100% - 44px))}
+header{min-height:78px}
+header span{border-color:#678170}
+.header-note{margin-left:auto;color:#c6d3c7;font-size:.66rem;letter-spacing:.12em}
+.intro{position:relative;isolation:isolate;margin-top:clamp(22px,6vh,66px);padding:clamp(28px,5.1vw,65px);border:1px solid #43564b;border-radius:24px;overflow:hidden;background:linear-gradient(130deg,#1d2d24f7,#141f1afe 65%);box-shadow:0 18px 46px #060e094f}
+.intro h1{font-size:clamp(2.45rem,7vw,5.4rem);max-width:690px;line-height:.99;letter-spacing:-.066em}
+.intro .eyebrow{font-weight:750;letter-spacing:.21em;margin-bottom:16px}
+.intro>p:not(.eyebrow){max-width:36rem;margin-bottom:24px}
+.signal{position:absolute;z-index:-1;top:0;right:0;width:min(49%,365px);height:100%;pointer-events:none;opacity:.65;background:radial-gradient(circle at 81% 20%,#efcb7f79 0 2px,transparent 3px),radial-gradient(circle at 58% 35%,#91ba9c87 0 3px,transparent 4px),repeating-radial-gradient(circle at 79% 35%,transparent 0 27px,#89ab953f 28px 29px,transparent 30px 39px),radial-gradient(circle at 80% 25%,#63856d33,transparent 75%);mask-image:linear-gradient(115deg,transparent 2%,#000 48%)}
+form{position:relative;max-width:690px}
+form input{min-height:60px;padding:11px 14px 11px 45px;background:#101a15;border-color:#697c6c;border-radius:12px}
+.search-icon{position:absolute;left:14px;top:19px;color:#b8cbbd;pointer-events:none}
+form button{min-height:60px;border:none;border-radius:12px;padding-inline:24px;color:#232015;box-shadow:inset 0 1px #fff5dd70,0 2px 5px #1010117a}
+form button:hover{background:#f8dfa8}
+.search-scope{margin-top:15px;gap:8px}
+.search-scope button{background:#122018;border-color:#526658;padding-inline:15px}
+.search-scope button[aria-pressed=true]{background:#324337;border-color:#9db3a0;color:#fff}
+.examples button{border-color:#526658;padding-inline:12px;background:#16231b}
+#archive-intro{margin-top:10px;font-size:.88rem}
+#answer{margin-top:22px}
+body.has-query .intro{margin-top:18px;padding:24px 30px}
+body.has-query .intro h1{font-size:clamp(2.1rem,5vw,3.15rem)}
+body.has-query .intro .eyebrow{margin-bottom:9px}
+body.has-query .intro>p:not(.eyebrow):not(#archive-intro){margin-bottom:14px}
+body.has-query .signal{display:none}
+#results li{border:1px solid var(--line);background:#16221b;padding:14px 17px;margin-top:9px;border-radius:13px}
+#results li a{font-weight:680}
+#results li .source{letter-spacing:.015em}
+footer{border-color:#46554a}
+@media(max-width:520px){header,main,footer{width:calc(100% - 30px)}header{min-height:65px}.header-note{display:none}.intro{margin-top:20px;padding:25px 20px;border-radius:19px}.intro h1{line-height:1.02}.signal{opacity:.35}.intro>p:not(.eyebrow){margin-bottom:17px;font-size:.91rem}form button{padding-inline:13px}body.has-query .intro{padding:20px}.examples button{font-size:.78rem}#results li{padding-inline:14px}}
+@media(max-width:360px){.intro,body.has-query .intro{padding-inline:14px}form input{padding-left:32px}.search-icon{left:8px;width:18px}}
+
+body{min-height:100vh;background-repeat:no-repeat}
