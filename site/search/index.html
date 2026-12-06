@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; connect-src https://en.wikipedia.org https://en.wikivoyage.org https://api.crossref.org https://openlibrary.org https://www.ebi.ac.uk; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; connect-src https://en.wikipedia.org https://en.wikivoyage.org https://api.crossref.org https://openlibrary.org https://www.ebi.ac.uk https://archive.org; form-action 'none'; base-uri 'none'">
 <title>Frequency Search | Find what you want</title>
 <link rel="stylesheet" href="./search.css">
 <script type="module" src="./search.js"></script>
@@ -20,16 +20,19 @@
 <input id="q" name="q" type="search" maxlength="160" placeholder="Search by topic or place" autocomplete="off" required>
 <button type="submit">Search</button>
 </form>
+<div class="search-scope" role="group" aria-label="Search scope"><button id="standard-mode" type="button" aria-pressed="true">General</button><button id="archive-mode" type="button" aria-pressed="false">Archives</button></div>
+<p id="archive-intro" hidden>Find books and documents in the Internet Archive catalog. This does not search Wayback snapshots.</p>
 <div id="examples" class="examples" aria-label="Example searches"><span>Try:</span> <button type="button">Midland Michigan dam failure</button> <button type="button">Aphantasia mental imagery</button></div>
 </section>
+<div id="archive-examples" class="examples" hidden><span>Try:</span> <button type="button">Midland Michigan soil survey</button></div>
 <section id="answer" aria-label="Search results" hidden>
-<div class="toolbar"><span id="status" role="status" aria-live="polite"></span><label>Show <select id="filter"><option value="all">All results</option><option value="local">Official &amp; local</option><option value="reference">Reference &amp; places</option><option value="books">Books</option><option value="research">Research</option></select></label></div>
+<div class="toolbar"><span id="status" role="status" aria-live="polite"></span><label id="filter-label">Show <select id="filter"><option value="all">All results</option><option value="local">Official &amp; local</option><option value="reference">Reference &amp; places</option><option value="books">Books</option><option value="research">Research</option></select></label></div>
 <ol id="results"></ol>
 <details id="sources"><summary>Source status</summary><ul id="checks"></ul></details>
 <p><a id="web" href="https://duckduckgo.com/" rel="noreferrer" target="_blank">Search the wider web ↗</a> <small>Opens DuckDuckGo and sends your query there.</small></p>
 </section>
 <noscript>JavaScript is needed for the search. You can still visit the <a href="https://www.frequencyengine.com/">Frequency website</a>.</noscript>
 </main>
-<footer><details><summary>Coverage and privacy</summary><p>Frequency doesn’t keep a search history or use analytics on this page. When you press Search, your browser sends the query and your network address directly to the selected sources: Wikipedia, Wikivoyage, Open Library, Crossref, and Europe PMC. The local directory is searched on your device. Those services have their own privacy policies. Don’t include private information in a search.</p><p>This is a search of selected sources, not a full-web index. It won’t find every local notice, retailer, or new page. Result links go directly to their sources.</p></details></footer>
+<footer><details><summary>Coverage and privacy</summary><p>Frequency doesn’t keep a search history or use analytics on this page. When you press Search, your browser sends the query and your network address directly to the selected sources: Wikipedia, Wikivoyage, Open Library, Crossref, and Europe PMC. In Archives mode, only Internet Archive receives the query. The local directory is searched on your device. Those services have their own privacy policies. Don’t include private information in a search.</p><p>This is a search of selected sources, not a full-web index. It won’t find every local notice, retailer, or new page. Result links go directly to their sources.</p></details></footer>
 </body>
 </html>
