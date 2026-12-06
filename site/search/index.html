@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; connect-src https://en.wikipedia.org https://en.wikivoyage.org https://api.crossref.org; form-action 'none'; base-uri 'none'">
+<title>Frequency Search | Find what you want</title>
+<link rel="stylesheet" href="./search.css">
+<script type="module" src="./search.js"></script>
+</head>
+<body>
+<header><a href="https://www.frequencyengine.com/" aria-label="Frequency home"><img src="../frequency-approved.svg" width="132" height="30" alt="Frequency"></a><span>Search</span></header>
+<main>
+<section class="intro">
+<p class="eyebrow">FREQUENCY SEARCH</p>
+<h1>Find what you want.</h1>
+<p>Search reference articles, place guides, and published research. No ads or paid rankings.</p>
+<form id="search" role="search">
+<label for="q" class="sr">Search terms</label>
+<input id="q" name="q" type="search" maxlength="160" placeholder="Search by topic or place" autocomplete="off" required>
+<button type="submit">Search</button>
+</form>
+<div id="examples" class="examples" aria-label="Example searches"><span>Try:</span> <button type="button">Midland Michigan dam failure</button> <button type="button">Aphantasia mental imagery</button></div>
+</section>
+<section id="answer" aria-label="Search results" hidden>
+<div class="toolbar"><span id="status" role="status" aria-live="polite"></span><label>Show <select id="filter"><option value="all">All results</option><option value="reference">Reference &amp; places</option><option value="research">Research</option></select></label></div>
+<ol id="results"></ol>
+<details id="sources"><summary>Source status</summary><ul id="checks"></ul></details>
+<p><a id="web" href="https://duckduckgo.com/" rel="noreferrer" target="_blank">Search the wider web ↗</a> <small>Opens DuckDuckGo and sends your query there.</small></p>
+</section>
+<noscript>JavaScript is needed for the search. You can still visit the <a href="https://www.frequencyengine.com/">Frequency website</a>.</noscript>
+</main>
+<footer><details><summary>Coverage and privacy</summary><p>Frequency doesn’t keep a search history or use analytics on this page. When you press Search, your browser sends the query and your network address directly to Wikipedia, Wikivoyage, and Crossref. Those services have their own privacy policies. Don’t include private information in a search.</p><p>This is a search of selected sources, not a full-web index. It won’t find every local notice, retailer, or new page. Result links go directly to their sources.</p></details></footer>
+</body>
+</html>
