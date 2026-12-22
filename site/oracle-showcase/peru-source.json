@@ -1,0 +1,14 @@
+{
+  "scene": "S2A_T17LRK_20260807T152938_L2A",
+  "scene_datetime": "2026-08-07T15:36:06.178000Z",
+  "true_color_source": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/17/L/RK/2026/8/S2A_T17LRK_20260807T152938_L2A/TCI.tif",
+  "bounds_lon_lat": [
+    -77.88,
+    -9.57,
+    -77.31,
+    -9.11
+  ],
+  "relief_product": "Copernicus_DSM_COG_10_S10_00_W078_00_DEM",
+  "relief_source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S10_00_W078_00_DEM/Copernicus_DSM_COG_10_S10_00_W078_00_DEM.tif",
+  "relief_description": "30 m Copernicus surface model, hillshade from 30 m UTM geometry"
+}

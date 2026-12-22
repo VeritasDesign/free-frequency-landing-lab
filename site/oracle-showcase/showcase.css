@@ -1,0 +1,21 @@
+.oracle-demo{margin:1.35rem 0;background:var(--bg,#101616);border:1px solid var(--line,#364343);padding:clamp(10px,2vw,20px)}
+.oracle-demo-controls{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.oracle-demo button{font:inherit;font-size:clamp(12px,1.5vw,15px);font-weight:700;cursor:pointer;color:var(--text,#f1f4ee);background:var(--card,#182321);border:1px solid var(--line,#51615b);border-radius:4px;padding:10px 8px;min-height:42px;line-height:1.25}
+.oracle-demo button[aria-pressed=true]{color:var(--bg,#101616);background:var(--accent,#a9d3ac);border-color:var(--accent,#a9d3ac)}
+.oracle-demo button:focus-visible,.oracle-demo summary:focus-visible{outline:2px solid var(--accent,#a9d3ac);outline-offset:3px}
+.oracle-demo-frame{--split:50%;--scale:1;position:relative;aspect-ratio:4/3;max-height:560px;max-width:748px;margin:auto;overflow:hidden;background:#182426;isolation:isolate;border:1px solid var(--line,#526360)}
+.oracle-demo-pair{position:absolute;inset:0;overflow:hidden;transform:scale(var(--scale));transform-origin:center;pointer-events:none}
+.oracle-demo-pair img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;display:block}
+#oracle-demo-relief{clip-path:inset(0 0 0 calc(50% + (var(--split) - 50%)/var(--scale)))}
+.oracle-demo-label{position:absolute;top:8px;padding:6px 8px;font-size:12px;color:#fff;background:rgba(5,10,12,.8);border-radius:3px;z-index:2;pointer-events:none}
+.oracle-demo-label.left{left:8px}.oracle-demo-label.right{right:8px}
+.oracle-demo-divider{position:absolute;top:0;bottom:0;left:var(--split);width:2px;background:white;box-shadow:0 0 5px #000;transform:translateX(-50%);z-index:3;pointer-events:none}
+.oracle-demo-divider span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#f3f5ef;color:#13201e;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;font-size:21px;font-weight:bold;box-shadow:0 1px 10px #0009;white-space:nowrap}
+#oracle-demo-swipe{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:.001;cursor:ew-resize;touch-action:pan-y;z-index:4}
+.oracle-demo-frame:focus-within{outline:2px solid var(--accent,#a9d3ac);outline-offset:3px}
+.oracle-demo-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px}
+.oracle-demo-meta p{margin:0;font-weight:700;line-height:1.3}.oracle-demo-meta button{flex:none}
+.oracle-demo-hint,.oracle-demo-sources{font-size:12px;color:var(--muted,#b9c2bc);margin:.6rem 0}
+.oracle-demo-sources p{line-height:1.5;margin:.5rem 0}
+.oracle-demo-sources summary{cursor:pointer;min-height:28px}
+@media(max-width:430px){.oracle-demo{padding:9px}.oracle-demo-controls button{padding:8px 5px}.oracle-demo-label{font-size:10px;top:5px;padding:4px}.oracle-demo-divider span{width:36px;height:36px}.oracle-demo-meta p{font-size:14px}}
