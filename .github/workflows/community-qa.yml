@@ -1,0 +1,23 @@
+name: Community pre-publication browser checks
+on:
+  push:
+    branches: [patch/community-initiative-20270102]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify seal and prepare exact baseline
+        run: |
+          cd site
+          sha256sum --strict -c SHA256SUMS
+          git show 6904a45bd8c007988b6b52a4d559bc63fdd1620a:site/index.html > _baseline_test.html
+      - name: Verify all identities and widths using Chrome
+        run: |
+          python -m pip install playwright
+          python qa/community-test.py

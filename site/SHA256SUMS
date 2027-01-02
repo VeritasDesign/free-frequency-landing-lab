@@ -2,7 +2,7 @@ d6f3dec00f7d8016906e2f7c44dc4df55cc78833bbccca271ded7411f99a16ed  ./free-frequen
 00f0e22d9cc3190e84f4ff9c3c5194b0439cd664526238424a40805277dd2129  ./frequency-approved.svg
 dd486dfe9051bde29770315689b5f9ef79a74ce806f2737c665ecee0de350123  ./frequency-hardware-approved.png
 001036f6f42c0c87919af6365e4de37e1744e5b4f20e53afafe0585a3c397cc7  ./frequency-material.webp
-bc86551cd723ec543290c26cba78c7cf82e4e14a95914b90c1cf7854902d21e0  ./index.html
+c96dc45c895c18fbb5a6c052453d59703ead1f884834aef858e16ecda8abc619  ./index.html
 8ccff397a968b64a9292a686604f606a6063dbb0e22cbbfaa87d3179ecab97c0  ./listing-agent-beta-showcase.webp
 de70d0fb4a937dcfdf6b332cfc809d37ee6460e10422dca822783cd772a797cf  ./oracle-spectral-green.jpg
 50754b72b2a85720a6aac71f319ac02223e6591247d88830352daf42ed44c8b2  ./oracle-spectral-red.jpg
@@ -12,7 +12,7 @@ df7c1d97a014f7cc9cde8395e428a02763a4a776b51f36bd2a6bc0bc936a3576  ./robots.txt
 de70d0fb4a937dcfdf6b332cfc809d37ee6460e10422dca822783cd772a797cf  ./showroom-assets/oracle-spectral-green.jpg
 50754b72b2a85720a6aac71f319ac02223e6591247d88830352daf42ed44c8b2  ./showroom-assets/oracle-spectral-red.jpg
 9fd93e811b5f25778a8fea295a778c41dacdd84ee6d76913eda3810f0f3d883d  ./showroom-assets/oracle-water.jpg
-15b7b3d38ada1f907692864c4a8860ff71d3faab1f369c13ef723d4454742429  ./sitemap.xml
+0308bf5f630b87933007afaaff0f90ca1da77fa7f8cb0a1cd2fa9bee4844e12d  ./sitemap.xml
 b3acf6e033054a0deccee3a4462d4989b3ebb377b6991fcb733d013d2153d505  ./workshop-original.webp
 93cce4c00cd2b9fc00c3675273139c4f1badaedbfa283a1fe40160e82726c644  ./workshop-wall.webp
 fcf799eb0ab1fbdff54cb21a6578d1a34109d18acd819b48d264a4d5046e87f8  ./search/index.html
@@ -28,3 +28,4 @@ d99cf2aa11c01f0afed32a707dda95476ed050a83ddabf8c8643d5397bee6f5d  oracle-showcas
 e70cddedcf591566476e27067e4087ec5a377942be7f42043ab84b22f5e089d1  oracle-showcase/peru-source.json
 8ac5d04509f9b7e0cf17e5c1b00a405ceb168ddde9779d40a492e81b97397593  oracle-showcase/showcase.css
 4e0e07fb75bc583830173657ce736be5ee1911eb2460f41068b24910aff3f274  oracle-showcase/showcase.js
+2e50662e471310bbbafdf4533fcabbb1daee0fa8e3990e0c1987d33871ec2043  ./community/index.html

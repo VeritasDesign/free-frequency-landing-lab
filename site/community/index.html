@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Free technical assistance for independent businesses and community organizations. Tell Free Frequency what you need.">
+<meta name="theme-color" content="#111312">
+<title>Technology for good. | Free Frequency Community</title>
+<link rel="icon" href="../free-frequency-mark.svg" type="image/svg+xml">
+<link rel="canonical" href="https://www.frequencyengine.com/community/">
+<style>
+:root{--bg:#111312;--panel:#181b19;--text:#f4f2e9;--muted:#b3b8b0;--line:#353a34;--accent:#ffc800;--ink:#121410;--radius:3px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Arial,Helvetica,sans-serif}body[data-skin=frequency]{--bg:#111519;--panel:#21282d;--text:#f1f3f4;--muted:#b9c2c9;--line:#3a454e;--accent:#e3e9ed;--ink:#141b21;--radius:7px}body[data-skin=pirate]{--bg:#101112;--panel:#1b1d20;--text:#f7f5ee;--muted:#bfc2bd;--line:#45494a;--accent:#adff35;--ink:#102000;--radius:2px}a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.wrap{width:min(calc(100% - 48px),780px);margin:auto}header{border-bottom:1px solid var(--line)}header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}.brand{display:flex;gap:12px;align-items:center;font-size:14px;font-weight:800;text-decoration:none;letter-spacing:.04em}.brand img{width:36px;height:36px}.home{color:var(--muted);font-size:14px;white-space:nowrap}main{padding:clamp(42px,8vw,80px) 0 50px}.eyebrow{font:12px/1.5 monospace;letter-spacing:.12em;color:var(--accent);text-transform:uppercase}h1{font-size:clamp(44px,8vw,76px);line-height:1.04;letter-spacing:-.055em;margin:18px 0 20px}h2{font-size:29px;line-height:1.2;letter-spacing:-.035em;margin:0 0 16px}p{margin:0 0 16px;color:var(--muted)}.lead{font-size:clamp(18px,3vw,22px);max-width:620px}.promise{color:var(--text);font-weight:700;margin-top:24px}.help{border-top:1px solid var(--line);padding-top:30px;margin-top:34px}.services{line-height:1.85}.btn{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:12px 18px;min-height:48px;border:1px solid var(--accent);border-radius:var(--radius);background:var(--accent);color:var(--ink);font:700 15px Arial,sans-serif;cursor:pointer;text-decoration:none}.btn:hover{background:var(--text);color:var(--ink)}details{margin:24px 0 12px}summary{list-style:none;width:fit-content}summary::-webkit-details-marker{display:none}summary::marker{content:""}details[open] summary{margin-bottom:24px}.form{border:1px solid var(--line);padding:22px;border-radius:var(--radius);background:var(--panel)}label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}input,textarea{width:100%;padding:12px;background:var(--bg);color:var(--text);font:inherit;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:17px}textarea{min-height:110px;resize:vertical}.fine{font-size:14px}.email{color:var(--accent);overflow-wrap:anywhere}footer{padding:24px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}@media(max-width:380px){.wrap{width:calc(100% - 32px)}.brand{font-size:12px;gap:8px}.form{padding:14px}}
+</style>
+</head>
+<body data-skin="workshop">
+<header><div class="wrap"><a class="brand" href="../"><img src="../free-frequency-mark.svg" alt="">FREE FREQUENCY</a><a class="home" href="../">← Home</a></div></header>
+<main class="wrap">
+<p class="eyebrow">Frequency Community Initiative</p>
+<h1>Technology for good.</h1>
+<p class="lead">Free technical assistance for independent businesses and community organizations that need it.</p>
+<p class="promise">No sales pitch. No subscription. No obligation.</p>
+<section class="help" aria-labelledby="help-heading">
+<h2 id="help-heading">How can we help?</h2>
+<p class="services">Websites · Software · Digital marketing · Research · Automation<br>Document processing · Historical preservation</p>
+<details id="request-details"><summary class="btn">Tell us what you need&nbsp; →</summary>
+<form class="form" id="request-form">
+<p>Tell us a little about your organization and what would make a difference.</p>
+<label for="organization">Business or organization</label><input id="organization" name="organization" maxlength="150" required autocomplete="organization">
+<label for="town">Town or community</label><input id="town" name="town" maxlength="150" required>
+<label for="need">What do you need help with?</label><textarea id="need" name="need" maxlength="1500" required></textarea>
+<button type="submit" class="btn">Open email draft →</button>
+<p class="fine" style="margin-top:14px">Your answers stay in this page until you open your email app. Review and send the draft yourself. Please don't include sensitive personal information.</p>
+</form>
+</details>
+<p class="fine">Or email us directly: <a class="email" href="mailto:contact@frequencyengine.com?subject=Community%20help%20request">contact@frequencyengine.com</a></p>
+<p class="fine">Requests are reviewed individually, based on our capacity.</p>
+</section>
+</main>
+<footer><div class="wrap"><span>Free Frequency · Midland, Michigan</span><a href="../">Back to Frequency</a></div></footer>
+<script>
+try{const s=localStorage.getItem('ff-landing-skin');if(['workshop','frequency','pirate'].includes(s))document.body.dataset.skin=s}catch(e){}
+function communityMailto(organization,town,need){
+ const body='Hello Free Frequency,\n\nBusiness or organization: '+organization+'\nTown or community: '+town+'\n\nWhat would help:\n'+need;
+ return 'mailto:contact@frequencyengine.com?subject=Community%20help%20request&body='+encodeURIComponent(body);
+}
+document.getElementById('request-form').addEventListener('submit',event=>{
+ event.preventDefault();
+ const field=id=>document.getElementById(id).value.trim();
+ if(!field('organization')||!field('town')||!field('need'))return;
+ location.href=communityMailto(field('organization'),field('town'),field('need'));
+});
+</script>
+</body>
+</html>
